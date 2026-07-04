@@ -1,0 +1,8 @@
+2026-04-15 13:27:09,757 - pcb_yolo - INFO - Initializing Training Pipeline
+2026-04-15 13:27:09,759 - pcb_yolo - INFO - Random seed set to 42
+2026-04-15 13:27:12,070 - pcb_yolo - INFO - Starting training pipeline...
+2026-04-15 15:14:44,087 - pcb_yolo - ERROR - Training failed: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

@@ -1,5 +1,5 @@
 # Dataset Configuration
-path: Detecting-the-PCB-object-3
+path: C:/Users/Arshia/OneDrive/Documents/programming/python/image proccessing/yolo PCB object detection/Detecting-the-PCB-object-3
 train: train/images
 val: valid/images
 test: test/images

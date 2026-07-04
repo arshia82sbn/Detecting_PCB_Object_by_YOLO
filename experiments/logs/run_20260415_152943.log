@@ -1,0 +1,12 @@
+2026-04-15 15:29:43,445 - pcb_yolo - INFO - Initializing Training Pipeline
+2026-04-15 15:29:43,461 - pcb_yolo - INFO - Random seed set to 42
+2026-04-15 15:29:45,838 - pcb_yolo - INFO - Starting training pipeline...
+2026-04-15 19:21:44,604 - pcb_yolo - INFO - Training completed successfully.
+2026-04-15 19:21:44,623 - pcb_yolo - INFO - Best model registered at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\experiments\pcb_train\model.pt
+2026-04-15 19:21:44,624 - pcb_yolo - INFO - Training Pipeline Finished
+2026-04-15 20:25:49,002 - pcb_yolo - ERROR - Model file not found at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\pcb_yolo\experiments\pcb_train\weights\best.pt
+2026-04-15 20:25:50,007 - pcb_yolo - ERROR - Model file not found at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\pcb_yolo\experiments\pcb_train\weights\best.pt
+2026-04-15 20:25:51,017 - pcb_yolo - ERROR - Model file not found at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\pcb_yolo\experiments\pcb_train\weights\best.pt
+2026-04-15 20:25:52,026 - pcb_yolo - ERROR - Model file not found at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\pcb_yolo\experiments\pcb_train\weights\best.pt
+2026-04-15 20:25:53,036 - pcb_yolo - ERROR - Model file not found at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\pcb_yolo\experiments\pcb_train\weights\best.pt
+2026-04-15 20:28:54,837 - pcb_yolo - INFO - Loading model from C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\experiments\pcb_train\weights\best.pt for export to onnx...

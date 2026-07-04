@@ -1,0 +1,10 @@
+2026-04-13 22:08:12,987 - pcb_yolo - INFO - Initializing Training Pipeline
+2026-04-13 22:08:12,988 - pcb_yolo - INFO - Random seed set to 42
+2026-04-13 22:08:27,860 - pcb_yolo - INFO - Starting training pipeline...
+2026-04-13 22:08:31,663 - pcb_yolo - ERROR - Training failed: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.
+
+torch.cuda.is_available(): False
+torch.cuda.device_count(): 0
+os.environ['CUDA_VISIBLE_DEVICES']: None
+See https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.
+

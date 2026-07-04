@@ -1,0 +1,6 @@
+2026-06-30 14:29:07,112 - pcb_yolo - INFO - Initializing Training Pipeline
+2026-06-30 14:29:07,136 - pcb_yolo - INFO - Random seed set to 42
+2026-06-30 14:31:07,224 - pcb_yolo - INFO - Starting training pipeline...
+2026-06-30 14:31:11,818 - pcb_yolo - ERROR - Training failed: Dataset 'C://Users/Arshia/OneDrive/Documents/programming/python/image proccessing/yolo PCB object detection/pcb_yolo/configs/data_config.yaml' error  
+Dataset 'C://Users/Arshia/OneDrive/Documents/programming/python/image proccessing/yolo PCB object detection/pcb_yolo/configs/data_config.yaml' images not found , missing path 'C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\datasets\Detecting-the-PCB-object-3\valid\images'
+Note dataset download directory is 'C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\datasets'. You can update this in 'C:\Users\Arshia\AppData\Roaming\Ultralytics\settings.json'

@@ -1,0 +1,8 @@
+2026-07-04 02:19:05,549 - pcb_yolo - INFO - Initializing Training Pipeline
+2026-07-04 02:19:05,553 - pcb_yolo - INFO - Random seed set to 42
+2026-07-04 02:19:11,777 - pcb_yolo - INFO - Starting training pipeline...
+2026-07-04 04:56:41,879 - pcb_yolo - INFO - Training completed successfully.
+2026-07-04 04:56:41,899 - pcb_yolo - INFO - Best model registered at C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\ui\experiments\pcb_train\model.pt
+2026-07-04 04:56:41,901 - pcb_yolo - INFO - Training Pipeline Finished
+2026-07-04 10:21:50,588 - pcb_yolo - INFO - Loading model from C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\experiments\pcb_train\weights\best.pt for export to onnx...
+2026-07-04 10:21:53,647 - pcb_yolo - INFO - Model exported successfully to C:\Users\Arshia\OneDrive\Documents\programming\python\image proccessing\yolo PCB object detection\experiments\pcb_train\weights\best.onnx

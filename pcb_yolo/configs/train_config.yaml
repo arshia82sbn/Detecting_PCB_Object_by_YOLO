@@ -16,6 +16,5 @@ verbose: true
 seed: 42
 deterministic: true
 amp: true  # mixed precision training
-gradient_accumulation: 1
 project: 'experiments'
 name: 'pcb_train'
